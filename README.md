@@ -1,6 +1,6 @@
 # Bananacut — instaladores
 
-Aqui ficam os instaladores e as atualizações do **Bananacut**, um app de captura de tela para Windows que fica na bandeja do sistema. O código do app fica em outro repositório; este só guarda os releases.
+Aqui ficam os instaladores e as atualizações do **Bananacut**, um app de captura de tela para Windows que fica na bandeja do sistema.
 
 O Bananacut está em **alpha**: funciona, mas recursos e atalhos ainda podem mudar.
 
