@@ -5,6 +5,17 @@ O formato segue o [Keep a Changelog](https://keepachangelog.com/pt-BR/1.1.0/) e 
 
 Enquanto o app estiver em alpha, recursos, atalhos e formatos podem mudar de uma versão para outra sem aviso.
 
+## [0.1.0-alpha.6] - 2026-12-18
+
+### Adicionado
+
+- Captura com rolagem (`Shift+PrtSc`, "Com rolagem" na biblioteca ou "Capturar com rolagem" na bandeja), para páginas, conversas e documentos maiores que a tela:
+  - A área que rola sob o mouse fica marcada; um clique escolhe, e arrastar marca uma área à mão.
+  - O Bananacut rola sozinho até o fim e junta tudo numa imagem só. Cabeçalhos e rodapés fixos aparecem uma vez só.
+  - Mexer no mouse passa a rolagem para você, com a roda. `Enter` conclui e `Esc` cancela.
+  - Se outra janela aparecer por cima da área, a rolagem automática para, em vez de rolar a janela errada.
+  - A imagem vai até 30.000 px de altura. O atalho pode ser trocado em Configurações > Atalhos.
+
 ## [0.1.0-alpha.5] - 2026-12-18
 
 ### Adicionado
