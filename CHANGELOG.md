@@ -5,6 +5,17 @@ O formato segue o [Keep a Changelog](https://keepachangelog.com/pt-BR/1.1.0/) e 
 
 Enquanto o app estiver em alpha, recursos, atalhos e formatos podem mudar de uma versão para outra sem aviso.
 
+## [0.1.0-alpha.5] - 2026-12-18
+
+### Adicionado
+
+- Captura de janela (`Alt+PrtSc`, "Janela" na biblioteca ou "Capturar janela" na bandeja): a janela sob o mouse fica realçada e um clique a captura inteira, mesmo com outra janela por cima, sem a sombra e com os cantos arredondados transparentes. Arrastar ainda marca uma área. O atalho pode ser trocado em Configurações > Atalhos.
+- Editor: ferramenta Recortar (C). Arraste as alças ou desenhe outra área, `Enter` ou "Recortar" aplica e `Esc` cancela. O recorte entra no desfazer, e as anotações não se perdem: desfazer volta a imagem inteira com tudo no lugar.
+- Editor: setas, retângulos, elipses, marca-texto e desfoque selecionados mostram alças para redimensionar; nas setas, as alças mudam as pontas. `Shift` mantém quadrado (ou o ângulo da seta).
+- Editor: zoom de 10% a 800% com `Ctrl`+roda do mouse (no ponto do mouse), `Ctrl++` e `Ctrl+-`, `Ctrl+0` para caber na janela e `Ctrl+1` para 100%, ou pelos botões no rodapé. Botão do meio arrasta a imagem ampliada.
+- Biblioteca: `Ctrl+V` (ou "Colar" no menu de contexto) cola na pasta selecionada a imagem da área de transferência ou arquivos de imagem copiados no Explorer. "Colar nesta pasta" no menu de uma pasta cola direto nela.
+- As novidades de cada versão aparecem na descrição do release e no `CHANGELOG.md` do repositório de releases.
+
 ## [0.1.0-alpha.4] - 2026-12-18
 
 ### Adicionado
