@@ -1,0 +1,80 @@
+# Histórico de versões
+
+Todas as mudanças relevantes do Bananacut ficam aqui, da mais nova para a mais antiga.
+O formato segue o [Keep a Changelog](https://keepachangelog.com/pt-BR/1.1.0/) e as versões seguem o [versionamento semântico](https://semver.org/lang/pt-BR/).
+
+Enquanto o app estiver em alpha, recursos, atalhos e formatos podem mudar de uma versão para outra sem aviso.
+
+## [0.1.0-alpha.4] - 2026-12-18
+
+### Adicionado
+
+- Configurações em abas: Geral (pasta, tema e inicialização) e Atalhos.
+- Aba Atalhos: troca os atalhos de Capturar área e Capturar tela inteira gravando a combinação no próprio campo, desliga um atalho ou volta ao padrão. Cada atalho mostra se está funcionando, se está ocupado por outro programa ou se o substituto está valendo.
+- Quando a tecla PrtSc está ocupada (no Windows 11, geralmente pela Ferramenta de Captura), a aba Atalhos explica o motivo, abre a página de teclado das Configurações do Windows e tenta registrar de novo ao voltar para a janela.
+
+### Corrigido
+
+- Se o atalho de captura estava ocupado, o Bananacut passava para `Ctrl+Shift+PrtSc` sem avisar quando abria junto com o Windows, e quem apertava PrtSc achava que o app não funcionava. Agora ele avisa ao abrir, e clicar no aviso abre a aba Atalhos.
+
+## [0.1.0-alpha.3] - 2026-12-18
+
+### Corrigido
+
+- O pacote de instalação e de atualização passa a ser marcado como 64 bits (x64), igual ao app. A alpha.2 saiu marcada como 32 bits; quem a instalou recebe esta versão pela atualização automática.
+
+## [0.1.0-alpha.2] - 2026-12-18
+
+Primeira versão distribuída pelo instalador, com atualização automática.
+
+### Adicionado
+
+- Modo escuro. Por padrão o app segue o modo claro/escuro do Windows e acompanha a troca na hora; o menu da bandeja ganhou "Tema" (Igual ao Windows, Claro, Escuro), e a escolha fica salva em `%APPDATA%\Bananacut\settings.json`.
+- Barras de título escuras no tema escuro e menu da bandeja com o visual do Bananacut.
+- Biblioteca de capturas, aberta ao clicar no ícone da bandeja (ou em "Abrir biblioteca" no menu):
+  - Pastas à esquerda: Geral (a pasta `Imagens\Bananacut`) e as subpastas dela. Dá para criar (`Ctrl+Shift+N`), renomear (`F2`) e excluir (`Del`, vai para a Lixeira).
+  - A pasta selecionada é a pasta ativa: as novas capturas são salvas nela, e a escolha fica salva.
+  - Miniaturas agrupadas por dia (Hoje, Ontem, data), das mais novas para as mais antigas.
+  - Arrastar miniaturas para uma pasta move as capturas; arrastar para fora do app (Explorer, e-mail, chat) leva os arquivos. "Mover para" no menu de contexto faz o mesmo pelo teclado.
+  - Duplo clique ou `Enter` abre no editor; `Ctrl+C` copia a imagem (ou os arquivos, se forem várias); `F2` renomeia; `Del` manda para a Lixeira.
+  - Capturar área e tela inteira direto da biblioteca, que sai da frente durante a captura.
+  - A lista acompanha o que muda na pasta pelo Explorer.
+- Barras de rolagem finas nas cores do tema e visual de botão desabilitado.
+- Carimbo numerado (antes "passo numerado", tecla `N`):
+  - Clique põe o próximo número; arrastar desenha uma caixa com o número no canto, num gesto só (desfeito junto com `Ctrl+Z`).
+  - Ao excluir um carimbo, os de número maior descem um, e a sequência fica sem buraco.
+  - O botão da ferramenta mostra o próximo número. A contagem recomeça em cada imagem.
+  - Cor laranja na paleta e sombra curta sob o carimbo.
+- Configurações (no menu da bandeja e no botão de engrenagem da biblioteca):
+  - Pasta das capturas, já com a padrão (`Imagens\Bananacut`); "Escolher pasta…", "Abrir no Explorer" e "Usar a pasta padrão". As capturas que já existem ficam onde estão.
+  - Tema (Igual ao Windows, Claro, Escuro).
+  - Tudo vale na hora e fica em `settings.json`.
+- Captura com atraso, para dar tempo de abrir um menu ou arrumar a tela:
+  - Botão "Com atraso" na biblioteca e "Capturar com atraso" no menu da bandeja: área ou tela inteira em 3, 5 ou 10 segundos.
+  - Contagem regressiva no canto do monitor do mouse, com "Cancelar". Ela não tira o foco de nada (menus abertos continuam abertos) e some antes da captura.
+  - `--delay N` (1 a 60 s) junto com `--region` ou `--fullscreen`.
+- Instalador e atualização automática (Velopack):
+  - `Bananacut-win-Setup.exe` instala na pasta do usuário, sem administrador, com atalho no menu Iniciar e entrada em "Aplicativos instalados".
+  - O app procura versões novas 45 s depois de abrir e a cada 4 horas, no repositório público de releases, e baixa só a diferença. Avisa na bandeja quando a versão está pronta; "Reiniciar e atualizar" no menu aplica na hora, ou ela entra sozinha na próxima vez que o app abrir.
+  - "Procurar atualizações" no menu da bandeja.
+  - `scripts/release.ps1` gera o instalador e, com `-Publish`, publica o release.
+- Iniciar com o Windows: ligado ao instalar, com um interruptor em Configurações > Inicialização. Respeita o que for desativado no Gerenciador de Tarefas, e a desinstalação remove a entrada. Ao abrir junto com o Windows, o app fica quieto na bandeja.
+
+### Alterado
+
+- O clique esquerdo no ícone da bandeja abre a biblioteca, em vez de capturar uma área. A captura continua no `PrtSc` e no menu.
+- "Abrir pasta de capturas" abre a pasta ativa.
+- O app tem um `Main` próprio (`Program.cs`), para o Velopack rodar antes do WPF.
+
+## [0.1.0-alpha.1] - 2026-12-17
+
+Primeira versão alpha.
+
+### Adicionado
+
+- Ícone na bandeja com menu: capturar área, capturar tela inteira, abrir pasta de capturas, Sobre e Sair.
+- Atalhos globais: `PrtSc` captura uma área (ou `Ctrl+Shift+PrtSc`, se outro programa já usar a tecla) e `Ctrl+PrtSc` captura todos os monitores.
+- Seleção de área com a tela congelada em todos os monitores. O monitor sob o mouse já vem selecionado: um clique captura esse monitor e arrastar seleciona uma área.
+- Cada captura é salva em `Imagens\Bananacut` como PNG e copiada para a área de transferência.
+- Editor de anotações com seta, retângulo, elipse, marca-texto, texto, passos numerados e desfoque, 6 cores, 3 espessuras, desfazer e refazer, copiar, salvar e salvar como.
+- Identidade do Bananacut: ícone, paleta banana e janela Sobre com o mascote, a versão e o selo do estágio.
