@@ -4,6 +4,10 @@ Aqui ficam os instaladores e as atualizações do **Bananacut**, um app de captu
 
 O Bananacut está em **alpha**: funciona, mas recursos e atalhos ainda podem mudar.
 
+## O que há de novo
+
+Cada [release](../../releases) diz o que mudou naquela versão, e o [CHANGELOG](CHANGELOG.md) junta todas, da mais nova para a mais antiga.
+
 ## Como instalar
 
 1. Abra o [último release](../../releases) e baixe `Bananacut-win-Setup.exe`.
