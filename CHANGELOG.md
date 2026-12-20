@@ -5,6 +5,19 @@ O formato segue o [Keep a Changelog](https://keepachangelog.com/pt-BR/1.1.0/) e 
 
 Enquanto o app estiver em alpha, recursos, atalhos e formatos podem mudar de uma versão para outra sem aviso.
 
+## [0.1.0-alpha.7] - 2026-12-20
+
+### Adicionado
+
+- Gravar passo a passo (`Ctrl+Shift+G`, "Passo a passo" na biblioteca ou "Gravar passo a passo" na bandeja): cada clique vira um print numerado, com o ponto do clique marcado e um texto pronto ("Clique em **Salvar**", "Clique com o botão direito em **Arquivo.txt**").
+  - Enter, Esc, Tab e atalhos como `Ctrl+S` viram um passo "Pressione Ctrl+S". O que é digitado nunca é gravado.
+  - A barra da gravação mostra quantos passos já foram, pausa, conclui e descarta, e escolhe o que capturar: o monitor do clique, a tela inteira ou uma janela só. Ela não aparece nos prints.
+  - Antes de salvar, cada print é tarjado em memória: campos de senha, e o que o OCR do Windows reconhecer como chave SSH, token, e-mail, CPF, CNPJ, cartão ou senha. O print original nunca vai para o disco.
+  - Em gerenciadores de senha e terminais (lista em `guideExcludedApps`) nenhum print é tirado, e a barra avisa. Se a janela de um desses apps aparecer no print de outro, só a parte visível dela sai tarjada.
+  - Editor do guia: título, texto de cada passo, excluir, duplicar, juntar, subir, descer e arrastar passos (a numeração acompanha), recortar, tarjar uma área num passo ou em todos, trocar o print e a cor da marca do clique.
+  - O guia fica salvo em `Documentos\Bananacut\Guias` como `.bcguide` e pode ser aberto de novo pela bandeja ("Abrir guia passo a passo…").
+  - Exporta para PDF, Word (.docx) e Markdown (pasta com imagens), ou copia o guia inteiro, com textos e prints, para colar no Word ou num e-mail.
+
 ## [0.1.0-alpha.6] - 2026-12-18
 
 ### Adicionado
