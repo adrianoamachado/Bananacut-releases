@@ -5,6 +5,18 @@ O formato segue o [Keep a Changelog](https://keepachangelog.com/pt-BR/1.1.0/) e 
 
 Enquanto o app estiver em alpha, recursos, atalhos e formatos podem mudar de uma versão para outra sem aviso.
 
+## [0.1.0-alpha.8] - 2026-12-21
+
+### Adicionado
+
+- Gravar vídeo (`Ctrl+Alt+PrtSc`, "Vídeo" na biblioteca ou "Gravar vídeo" na bandeja), em MP4:
+  - Escolha o que gravar com a tela congelada: um clique grava o monitor, arrastar marca uma área e `T` grava a tela inteira, com todos os monitores. "Gravar vídeo da tela inteira", na bandeja, começa direto.
+  - Uma barra mostra o tempo gravado, pausa, conclui e descarta; o mesmo atalho também conclui. A barra e a moldura da área não aparecem no vídeo. O ponteiro do mouse aparece.
+  - O vídeo vai para `Vídeos\Bananacut` e já fica copiado, pronto para colar num chat ou e-mail. Clicar no aviso abre a pasta; "Abrir pasta de vídeos" na bandeja também.
+  - Grava o som do computador e o microfone, cada um com liga e desliga na barra; a escolha fica para a próxima vez. Sem microfone, ou com o microfone bloqueado nas configurações de privacidade do Windows, a barra avisa e o vídeo segue.
+  - Usa o codificador de vídeo e de áudio do Windows (da placa de vídeo, quando houver), sem programas extras. 30 quadros por segundo, que podem ser trocados em `videoFrameRate` no `settings.json`.
+  - O atalho pode ser trocado em Configurações > Atalhos.
+
 ## [0.1.0-alpha.7] - 2026-12-20
 
 ### Adicionado
