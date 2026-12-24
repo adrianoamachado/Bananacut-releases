@@ -5,6 +5,18 @@ O formato segue o [Keep a Changelog](https://keepachangelog.com/pt-BR/1.1.0/) e 
 
 Enquanto o app estiver em alpha, recursos, atalhos e formatos podem mudar de uma versão para outra sem aviso.
 
+## [0.1.0-alpha.9] - 2026-12-23
+
+### Adicionado
+
+- Colar um print dentro do outro: no editor, `Ctrl+V` (ou o botão "Colar") põe a imagem copiada em cima da que está aberta. Arraste para mover e puxe um canto para mudar o tamanho; `Ctrl+Z` desfaz e `Delete` exclui.
+- `Ctrl+A` no editor seleciona a imagem inteira, sem marcar área, e `Ctrl+C` a copia com as anotações.
+
+### Corrigido
+
+- O editor não confirmava a cópia quando havia alterações não salvas.
+- Botões do editor ficavam cortados com a janela estreita; a largura mínima aumentou.
+
 ## [0.1.0-alpha.8] - 2026-12-21
 
 ### Adicionado
