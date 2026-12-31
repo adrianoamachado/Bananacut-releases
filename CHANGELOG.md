@@ -5,6 +5,18 @@ O formato segue o [Keep a Changelog](https://keepachangelog.com/pt-BR/1.1.0/) e 
 
 Enquanto o app estiver em alpha, recursos, atalhos e formatos podem mudar de uma versão para outra sem aviso.
 
+## [0.1.0-alpha.10] - 2026-12-31
+
+### Alterado
+
+- Capturar área (`PrtSc`) agora também captura janelas: a janela sob o mouse fica contornada e um clique a captura inteira, mesmo com outra por cima. Arrastar continua marcando uma área.
+- Para capturar o monitor inteiro em Capturar área, clique fora das janelas (área de trabalho ou barra de tarefas) ou aperte `M`.
+- As janelas do próprio Bananacut, como um editor aberto, também podem ser escolhidas.
+
+### Removido
+
+- "Capturar janela", na bandeja e na biblioteca, e o atalho `Alt+PrtSc`, que volta a ser do Windows: Capturar área faz as duas coisas.
+
 ## [0.1.0-alpha.9] - 2026-12-23
 
 ### Adicionado
