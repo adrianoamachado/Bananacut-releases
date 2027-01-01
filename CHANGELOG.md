@@ -5,6 +5,12 @@ O formato segue o [Keep a Changelog](https://keepachangelog.com/pt-BR/1.1.0/) e 
 
 Enquanto o app estiver em alpha, recursos, atalhos e formatos podem mudar de uma versão para outra sem aviso.
 
+## [0.1.0-alpha.11] - 2027-01-01
+
+### Adicionado
+
+- Passo a passo: "Editar print…" abre a imagem do passo no mesmo editor das capturas, com setas, formas, marca-texto, texto, carimbo numerado, desfoque, recorte e colagem. Também abre com duplo clique no print ou `Ctrl+E`. "Aplicar ao passo" leva o resultado para o guia, e dá para editar de novo as anotações enquanto ele estiver aberto.
+
 ## [0.1.0-alpha.10] - 2026-12-31
 
 ### Alterado
